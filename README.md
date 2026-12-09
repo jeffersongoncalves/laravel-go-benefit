@@ -2,6 +2,10 @@
 
 # Laravel Go Benefit
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-benefit?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-benefit/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-benefit/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-benefit/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-benefit?style=flat-square)](LICENSE.md)
+
 Translatable benefits for [Laravel for Go](https://go.laravel.com): one `benefits` table with a translatable name and description, a unique slug and a locale fallback.
 
 Go port of [jeffersongoncalves/laravel-benefit](https://github.com/jeffersongoncalves/laravel-benefit).
